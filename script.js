@@ -3,7 +3,7 @@
    ← GANTI TANGGAL DI SINI
 ============================================ */
 const targetDate = new Date('2026-12-07T16:50:00').getTime();
-const targetDateString = '6 Desember 2026, 23:59';
+const targetDateString = '7 Desember 2026, 16:50';
 
 /* ============================================
    ELEMENT REFERENCES
