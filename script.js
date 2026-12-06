@@ -2,7 +2,7 @@
    KONFIGURASI
    ← GANTI TANGGAL DI SINI
 ============================================ */
-const targetDate = new Date('2026-12-05T13:07:00').getTime();
+const targetDate = new Date('2026-12-07T16:50:00').getTime();
 const targetDateString = '6 Desember 2026, 23:59';
 
 /* ============================================
