@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no" />
+    <title>AMICCO - M for Memories</title>
+
+    <link href="https://fonts.googleapis.com/css2?family=Press+Start+2P&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="style.css" />
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css" />
+    <script src="https://cdn.jsdelivr.net/npm/canvas-confetti@1.9.2/dist/confetti.browser.min.js"></script>
+</head>
+<body>
+
+    <!-- ===== BACKGROUND ===== -->
+    <div class="bg-wrapper">
+        <div class="bg-mario"></div>
+        <div class="bg-wreck"></div>
+        <div class="stars"></div>
+        <div class="cloud cloud1">☁️</div>
+        <div class="cloud cloud2">☁️</div>
+        <div class="cloud cloud3">☁️</div>
+        <div class="cloud cloud4">☁️</div>
+        <div class="mushroom m1">🍄</div>
+        <div class="mushroom m2">🍄</div>
+        <div class="mushroom m4">🍄</div>
+        <div class="shooting-star">⭐</div>
+        <div class="shooting-star2">⭐</div>
+        <div class="shooting-star3">⭐</div>
+        <div class="question-block">❓</div>
+        <div class="coin coin1">🪙</div>
+        <div class="coin coin3">🪙</div>
+        <div class="coin coin4">🪙</div>
+        <div class="brick brick1">🧱</div>
+        <div class="brick brick4">🧱</div>
+        <div class="brick brick6">🧱</div>
+        <div class="tree tree1">🌳</div>
+        <div class="tree tree2">🌳</div>
+        <div class="tree tree3">🌳</div>
+        <div class="hammer2">🔨</div>
+        <div class="super-star star1">⭐</div>
+        <div class="super-star star2">⭐</div>
+    </div>
+
+    <!-- ===== NAVBAR ===== -->
+    <div class="navbar-wrapper">
+        <div class="navbar-top-brick"></div>
+        <nav class="navbar">
+            <div class="container">
+                <div class="logo">
+                    <div class="logo-wrapper">
+                        <span class="logo-emoji">🍄</span>
+                    </div>
+                    <span class="logo-text">PLC 2K26</span>
+                </div>
+                <div class="nav-right">
+                    <a href="#" class="nav-link"><span class="nav-emoji">🏠</span> HOME</a>
+                    <a href="#videoSection" class="nav-link"><span class="nav-emoji">🎬</span> VIDEO</a>
+                    <a href="#contact" class="nav-link"><span class="nav-emoji">📞</span> CONTACT</a>
+                </div>
+            </div>
+        </nav>
+    </div>
+
+    <!-- ===== MAIN ===== -->
+    <main class="hero">
+        <div class="container hero-content">
+
+            <div class="pixel-badge">★ PLC 2K26 SELESAI ★</div>
+
+            <div class="logo-hero">
+                <h1 class="hero-title">AMICCO</h1>
+            </div>
+
+            <div class="typing-container">
+                <span class="typing-text" id="typingText"></span>
+                <span class="typing-cursor">|</span>
+            </div>
+
+            <!-- ===== COUNTDOWN ===== -->
+            <section id="countdownSection" class="pixel-card glass card-hover">
+                <h2><span class="pixel-icon float-icon">⏳</span> Menuju Perpisahan</h2>
+                <p class="countdown-subtitle">Video perpisahan panitia akan muncul setelah waktu berikut habis:</p>
+
+                <div class="countdown-wrapper">
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="days">00</span>
+                        <span class="countdown-label">Hari</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="hours">00</span>
+                        <span class="countdown-label">Jam</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="minutes">00</span>
+                        <span class="countdown-label">Menit</span>
+                    </div>
+                    <div class="countdown-box">
+                        <span class="countdown-number" id="seconds">00</span>
+                        <span class="countdown-label">Detik</span>
+                    </div>
+                </div>
+
+                <div class="countdown-target" id="countdownTarget">Target: -</div>
+            </section>
+
+            <!-- ===== VIDEO SECTION ===== -->
+            <section id="videoSection" class="pixel-card glass card-hover video-section hidden-section">
+                <h2><span class="pixel-icon bounce-icon">🎬</span> Til We Meet Again</h2>
+                <p class="video-subtitle">
+                    Video perpisahan panitia sudah siap!<br>
+                    Klik tombol di bawah untuk menonton 🍄
+                </p>
+
+                <div class="video-cta">
+                    <a 
+                        href="https://drive.google.com/file/d/XXXXXXXXXXX/view" 
+                        target="_blank" 
+                        rel="noopener noreferrer" 
+                        class="btn-pixel btn-video-cta"
+                        id="driveBtn"
+                    >
+                        <i class="fas fa-play-circle"></i> Tonton Video Perpisahan
+                    </a>
+                    <p class="video-cta-note">
+                        <i class="fas fa-external-link-alt"></i> Akan membuka Google Drive di tab baru
+                    </p>
+                </div>
+
+                <div class="video-info">
+                    <span>🎥 Durasi: ± X menit</span>
+                    <span>📁 Google Drive</span>
+                    <span>🎵 Pakai headphone biar lebih mantap</span>
+                </div>
+            </section>
+
+            <!-- ===== FAREWELL TEXT ===== -->
+            <section class="pixel-card glass card-hover farewell-text-section">
+                <p class="farewell-text">
+                    Terima kasih untuk semua peserta, panitia, sponsor, dan semua yang sudah membuat
+                    <span class="highlight">PLC 2K26 - AMICCO</span> jadi momen yang tak terlupakan.
+                    <br />Sampai jumpa di pertualangan berikutnya! 🍄
+                </p>
+            </section>
+
+        </div>
+    </main>
+
+    <!-- ===== FOOTER ===== -->
+    <footer id="contact">
+        <div class="container">
+            <div class="footer-content">
+                <div class="footer-logo">🍄 AMICCO</div>
+                <p>© 2026 - <span class="pixel-text">Til We Meet Again</span></p>
+                <div class="footer-socials">
+                    <a href="https://instagram.com/official_posh" target="_blank" rel="noopener noreferrer"><i class="fab fa-instagram"></i></a>
+                    <a href="https://www.tiktok.com/@smaburbandarlampung" target="_blank" rel="noopener noreferrer"><i class="fab fa-tiktok"></i></a>
+                    <a href="https://youtu.be/8Kw8W2_kYUg" target="_blank" rel="noopener noreferrer"><i class="fab fa-youtube"></i></a>
+                </div>
+            </div>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
